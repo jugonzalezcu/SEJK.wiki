@@ -1,5 +1,3 @@
-# Diseño de la solución
-
 En esta sección se presenta el diseño conceptual y tecnológico del proyecto SEJK (Sistema de Estudio Julick). Se describen las relaciones entre los componentes del sistema, la interacción con el usuario y las consideraciones ambientales relacionadas con su desarrollo.
 
 ## 1. Diagramas de caja negra (abstractos)
