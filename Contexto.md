@@ -56,3 +56,63 @@ El proyecto se concentra en demostrar el funcionamiento de sus dos versiones com
 prototipos.
 
 Por lo tanto, no contempla inicialmente el desarrollo de una plataforma educativa comercial completa ni la implementación de todas las funcionalidades que podrían incorporarse en versiones posteriores.
+
+
+
+# Roadmap — Desarrollo del proyecto SEJK
+
+## Descripción general
+
+La ruta de desarrollo del proyecto SEJK documenta la evolución del sistema electrónico, desde la primera versión funcional basada en un LED hasta la segunda versión, que incorpora un sistema de audio. El proceso incluye el diseño electrónico, la elaboración de la PCB, la programación del microcontrolador, las pruebas de funcionamiento y la documentación técnica.
+
+## Etapas de desarrollo
+
+### 1. Diseño inicial — Versión 1.0 LED
+
+**Objetivo:** desarrollar un circuito electrónico capaz de controlar un LED como elemento de salida.
+
+- [x] Definición de la función principal del circuito.
+- [x] Elaboración del diagrama eléctrico.
+- [x] Diseño de la PCB en KiCad.
+- [x] Generación de los archivos de fabricación.
+- [x] Desarrollo del programa para el ESP32.
+- [x] Ensamblaje y comprobación del funcionamiento del LED.
+
+**Resultado:** primera versión del sistema electrónico con control de iluminación.
+
+### 2. Ampliación del sistema — Versión 2.0 LED + Audio
+
+**Objetivo:** ampliar las capacidades de la versión inicial mediante la incorporación de un sistema de audio.
+
+- [x] Adaptación del diseño electrónico para integrar el altavoz.
+- [x] Actualización del esquema eléctrico.
+- [x] Diseño de la nueva PCB en KiCad.
+- [x] Generación de los archivos Gerber para fabricación.
+- [x] Actualización del programa para integrar las funciones de LED y audio.
+- [x] Fabricación y ensamblaje de la PCB.
+- [x] Pruebas de funcionamiento del LED y del altavoz.
+
+**Resultado:** versión 2.0 ensamblada y con funcionamiento comprobado de las dos salidas.
+
+### 3. Documentación técnica y organización del repositorio
+
+**Objetivo:** organizar los archivos del proyecto para facilitar su consulta, reproducción y mantenimiento.
+
+- [x] Organización de los archivos de la versión 1.0.
+- [x] Organización de los archivos de la versión 2.0.
+- [x] Inclusión de esquemas eléctricos y archivos de fabricación.
+- [x] Incorporación de imágenes de la PCB en 2D y 3D.
+- [x] Organización de los diagramas de cajas negras.
+- [x] Preparación de la documentación del proyecto en GitHub.
+
+**Resultado:** repositorio estructurado para consultar los diseños, la programación y la documentación de ambas versiones.
+
+## Estado actual
+
+La versión 2.0 del proyecto SEJK integra el control de un LED y la reproducción de audio mediante una PCB diseñada en KiCad, fabricada y probada. El repositorio reúne los archivos de diseño, programación y documentación asociados al desarrollo.
+
+## Evolución prevista
+
+Las posibles mejoras futuras incluyen ampliar las funciones del sistema, optimizar el diseño electrónico y actualizar la documentación conforme se desarrollen nuevas versiones.
+
+Las mejoras futuras se consideran propuestas de evolución y no funcionalidades implementadas en la versión actual.
